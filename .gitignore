@@ -1,0 +1,5 @@
+*
+!.gitignore
+!icab_verifier.py
+!README.md
+!requirements.txt

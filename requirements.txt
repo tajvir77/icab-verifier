@@ -1,0 +1,12 @@
+transformers>=5.0.0
+accelerate
+pymupdf
+rapidfuzz
+openpyxl
+pandas
+requests
+pillow
+numpy
+rapidocr-onnxruntime
+onnxruntime
+ipykernel
