@@ -26,11 +26,6 @@ Checking hundreds of certificates by hand is slow and error-prone. This project 
 - **NOT ENOUGH INFORMATION:** required information is missing, unreadable or not found.
 - **API ERROR:** reference data could not be checked; retry later.
 
-## Key Features
-- Ignores titles such as Md., Mr. and Dr. when comparing names
-- Resumes an interrupted batch without repeating finished files
-- Copies flagged certificates into separate folders for manual review
-
 ## Built With
 Python, PyTorch, Transformers, PaddleOCR-VL, RapidOCR, PyMuPDF, RapidFuzz, pandas, openpyxl
 
